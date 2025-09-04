@@ -103,7 +103,7 @@ def main():
                 initialize_game()
                 st.rerun()
             else:
-                st.error("Please enter names for both players!")
+                st.error("Please input the names for both players!")
         
         return
     
